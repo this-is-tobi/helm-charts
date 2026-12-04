@@ -1,7 +1,7 @@
 apiVersion: v2
 name: cnpg-cluster
 type: application
-version: 2.4.0
+version: 2.4.1
 appVersion: "1.29.0"
 description: "DEPRECATED - use the official CloudNativePG cluster chart. A Helm Chart to deploy easily a CNPG cluster"
 home: https://cloudnative-pg.io

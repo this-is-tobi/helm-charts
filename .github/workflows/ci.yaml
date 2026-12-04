@@ -40,7 +40,7 @@ jobs:
     with:
       CT_CONF_PATH: ci/configs/chart-testing.yaml
       CHARTS_DIR: .
-      HELM_DOCS_VERSION: v1.14.2
+      HELM_DOCS_VERSION: v1.15.1
       LINT_CHARTS: false
       LINT_DOCS: true
 
