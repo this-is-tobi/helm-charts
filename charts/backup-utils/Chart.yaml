@@ -10,10 +10,10 @@ annotations:
   artifacthub.io/license: MIT
   artifacthub.io/changes: |
     - kind: changed
-      description: Update dependency norwoodj/helm-docs to v1.15.1
+      description: Update ghcr.io/this-is-tobi/tools/backup docker tag to v1.4.11
       links:
         - name: Pull Request
-          url: https://github.com/this-is-tobi/helm-charts/pull/165
+          url: https://github.com/this-is-tobi/helm-charts/pull/169
 keywords:
 - backup
 - postgresql
