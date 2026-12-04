@@ -1,6 +1,6 @@
 # homepage
 
-![Version: 0.3.1](https://img.shields.io/badge/Version-0.3.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: v2.8.0](https://img.shields.io/badge/AppVersion-v2.8.0-informational?style=flat-square)
+![Version: 0.4.0](https://img.shields.io/badge/Version-0.4.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: v2.9.1](https://img.shields.io/badge/AppVersion-v2.9.1-informational?style=flat-square)
 
 Secure, plug-and-play Helm chart for Homepage, the customizable application dashboard, with optional Kubernetes service discovery and built-in authentication.
 
@@ -30,7 +30,7 @@ helm install homepage tobi/homepage --namespace homepage --create-namespace
 
 **Using OCI Registry (Recommended):**
 ```sh
-helm install homepage oci://ghcr.io/this-is-tobi/charts/homepage --version 0.3.1 \
+helm install homepage oci://ghcr.io/this-is-tobi/charts/homepage --version 0.4.0 \
   --namespace homepage --create-namespace
 ```
 
@@ -49,7 +49,7 @@ spec:
   sources:
   - repoURL: ghcr.io/this-is-tobi/charts
     chart: homepage
-    targetRevision: 0.3.1
+    targetRevision: 0.4.0
     helm:
       releaseName: homepage
       values: |
