@@ -130,6 +130,27 @@
       ]
     },
     {
+      "description": "helm-docs is the one CI tool that changes the charts: the README of each is regenerated, its footer naming the version. Every chart gets a patch release, which ct requires of a chart that changed",
+      "matchDepNames": [
+        "norwoodj/helm-docs"
+      ],
+      "prBodyNotes": [
+        "A commit from github-actions[bot] follows within a minute: it writes the `artifacthub.io/changes` of every new chart version and regenerates the READMEs. Review the diff once it is there."
+      ],
+      "bumpVersions": [
+        {
+          "name": "Version of every chart",
+          "filePatterns": [
+            "/^charts/[^/]+/Chart\\.ya?ml$/"
+          ],
+          "matchStrings": [
+            "(?:^|\\n)version:\\s*\"?(?<version>\\d+\\.\\d+\\.\\d+)\"?(?:$|\\n)"
+          ],
+          "bumpType": "patch"
+        }
+      ]
+    },
+    {
       "description": "Actions and CI tool versions are not chart changes: ci(deps)",
       "matchFileNames": [
         ".github/**",
