@@ -1,7 +1,7 @@
 apiVersion: v2
 name: vso-utils
 type: application
-version: 2.4.0
+version: 2.4.1
 appVersion: "1.6.0"
 description: Production-ready Helm chart for managing HashiCorp Vault Secret Operator resources - sync static secrets, generate dynamic credentials, issue PKI certificates, and configure Vault authentication.
 deprecated: false
