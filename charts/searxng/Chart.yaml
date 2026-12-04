@@ -13,13 +13,13 @@ annotations:
   artifacthub.io/license: MIT
   artifacthub.io/changes: |
     - kind: changed
-      description: Update dependency norwoodj/helm-docs to v1.15.1
+      description: Update searxng docker tag to v2026.12.4-e734a72f5
       links:
         - name: Pull Request
-          url: https://github.com/this-is-tobi/helm-charts/pull/165
+          url: https://github.com/this-is-tobi/helm-charts/pull/171
   artifacthub.io/images: |
     - name: searxng
-      image: docker.io/searxng/searxng:2026.11.13-219b63b20
+      image: docker.io/searxng/searxng:2026.12.4-e734a72f5
     - name: valkey
       image: docker.io/valkey/valkey:9.1.0-alpine3.23@sha256:c9b77919daeba2c02ad954d0c844cc4e7142069d177b89c5fd771f405daf9e02
 keywords:
