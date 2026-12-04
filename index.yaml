@@ -5,6 +5,48 @@ entries:
       artifacthub.io/category: storage
       artifacthub.io/changes: |
         - kind: changed
+          description: Update ghcr.io/this-is-tobi/tools/backup docker tag to v1.4.11
+          links:
+            - name: Pull Request
+              url: https://github.com/this-is-tobi/helm-charts/pull/169
+      artifacthub.io/license: MIT
+    apiVersion: v2
+    appVersion: 1.4.11
+    created: "2026-12-04T20:25:14.790596518Z"
+    description: Production-ready Helm chart for automated backups of PostgreSQL,
+      MariaDB, MongoDB, etcd, Vault, Qdrant, and S3 buckets to S3-compatible storage
+      with configurable schedules and retention policies.
+    digest: b933b9e705f1a8815f28b0ebd7e10285f35ebd67fb09eba1d3f02ad06491369c
+    keywords:
+    - backup
+    - postgresql
+    - mariadb
+    - mongodb
+    - etcd
+    - vault
+    - qdrant
+    - s3
+    - rclone
+    - cronjob
+    - kubernetes
+    - database
+    - snapshots
+    maintainers:
+    - email: this-is-tobi@proton.me
+      name: this-is-tobi
+      url: https://this-is-tobi.com
+    name: backup-utils
+    sources:
+    - https://github.com/this-is-tobi/helm-charts
+    - https://github.com/this-is-tobi/tools
+    type: application
+    urls:
+    - https://github.com/this-is-tobi/helm-charts/releases/download/backup-utils-2.6.3/backup-utils-2.6.3.tgz
+    version: 2.6.3
+  - annotations:
+      artifacthub.io/category: storage
+      artifacthub.io/changes: |
+        - kind: changed
           description: Update dependency norwoodj/helm-docs to v1.15.1
           links:
             - name: Pull Request
@@ -5214,4 +5256,4 @@ entries:
     urls:
     - https://github.com/this-is-tobi/helm-charts/releases/download/vso-utils-0.0.1/vso-utils-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-04T19:04:49.913279073Z"
+generated: "2026-12-04T20:25:14.790922385Z"
