@@ -10,11 +10,11 @@ annotations:
   artifacthub.io/category: database
   artifacthub.io/license: MIT
   artifacthub.io/changes: |
-    - kind: deprecated
-      description: "The chart is deprecated: the official cluster chart of CloudNativePG replaces it, and the README maps the values"
+    - kind: changed
+      description: Update dependency norwoodj/helm-docs to v1.15.1
       links:
-      - name: Official cluster chart
-        url: https://github.com/cloudnative-pg/charts/tree/main/charts/cluster
+        - name: Pull Request
+          url: https://github.com/this-is-tobi/helm-charts/pull/165
 keywords:
 - postgresql
 - postgres
