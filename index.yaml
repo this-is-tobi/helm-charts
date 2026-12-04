@@ -3609,6 +3609,43 @@ entries:
   - annotations:
       artifacthub.io/changes: |
         - kind: changed
+          description: Update ghcr.io/gethomepage/homepage docker tag to v2.9.1
+          links:
+            - name: Pull Request
+              url: https://github.com/this-is-tobi/helm-charts/pull/170
+      artifacthub.io/images: |
+        - name: homepage
+          image: ghcr.io/gethomepage/homepage:v2.9.1
+      artifacthub.io/license: Apache-2.0
+    apiVersion: v2
+    appVersion: v2.9.1
+    created: "2026-12-04T20:32:51.639300987Z"
+    description: Secure, plug-and-play Helm chart for Homepage, the customizable application
+      dashboard, with optional Kubernetes service discovery and built-in authentication.
+    digest: 30f42752dbcbd03a68aae95192cb33457fb67e149eeb6754768db2dfe5723ed4
+    home: https://github.com/gethomepage/homepage
+    keywords:
+    - homepage
+    - dashboard
+    - startpage
+    - services
+    - kubernetes
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - email: this-is-tobi@proton.me
+      name: this-is-tobi
+      url: https://this-is-tobi.com
+    name: homepage
+    sources:
+    - https://github.com/this-is-tobi/helm-charts
+    - https://github.com/gethomepage/homepage
+    type: application
+    urls:
+    - https://github.com/this-is-tobi/helm-charts/releases/download/homepage-0.4.0/homepage-0.4.0.tgz
+    version: 0.4.0
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
           description: Update dependency norwoodj/helm-docs to v1.15.1
           links:
             - name: Pull Request
@@ -5300,4 +5337,4 @@ entries:
     urls:
     - https://github.com/this-is-tobi/helm-charts/releases/download/vso-utils-0.0.1/vso-utils-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-04T20:26:10.736287664Z"
+generated: "2026-12-04T20:32:51.639449103Z"
