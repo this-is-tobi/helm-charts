@@ -9,8 +9,11 @@ annotations:
   artifacthub.io/category: security
   artifacthub.io/license: MIT
   artifacthub.io/changes: |
-    - kind: added
-      description: "every entry of vaultStaticSecrets, vaultDynamicSecrets, vaultPKISecrets, vaultAuth and vaultConnection takes enabled: false, or a template that renders false or empty, leaves it out"
+    - kind: changed
+      description: Update dependency norwoodj/helm-docs to v1.15.1
+      links:
+        - name: Pull Request
+          url: https://github.com/this-is-tobi/helm-charts/pull/165
 keywords:
 - vault
 - secrets

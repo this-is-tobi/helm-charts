@@ -13,10 +13,10 @@ annotations:
   artifacthub.io/license: Apache-2.0
   artifacthub.io/changes: |
     - kind: changed
-      description: Update ghcr.io/gethomepage/homepage docker tag to v2.8.0
+      description: Update dependency norwoodj/helm-docs to v1.15.1
       links:
         - name: Pull Request
-          url: https://github.com/this-is-tobi/helm-charts/pull/159
+          url: https://github.com/this-is-tobi/helm-charts/pull/165
   artifacthub.io/images: |
     - name: homepage
       image: ghcr.io/gethomepage/homepage:v2.8.0

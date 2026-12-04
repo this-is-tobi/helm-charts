@@ -14,7 +14,10 @@ annotations:
   artifacthub.io/license: MIT
   artifacthub.io/changes: |
     - kind: changed
-      description: "The OCI address is oci://ghcr.io/this-is-tobi/charts/system-upgrade-controller; every earlier version is there too, with the same digest"
+      description: Update dependency norwoodj/helm-docs to v1.15.1
+      links:
+        - name: Pull Request
+          url: https://github.com/this-is-tobi/helm-charts/pull/165
   artifacthub.io/images: |
     - name: system-upgrade-controller
       image: docker.io/rancher/system-upgrade-controller:v0.20.2
