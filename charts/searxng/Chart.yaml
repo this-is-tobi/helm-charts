@@ -1,8 +1,8 @@
 apiVersion: v2
 name: searxng
 type: application
-version: 0.5.4
-appVersion: "2026.11.13-219b63b20"
+version: 0.6.0
+appVersion: "2026.12.4-e734a72f5"
 description: Secure, plug-and-play Helm chart for SearXNG, the privacy-respecting metasearch engine, with optional Valkey for its limiter.
 # Floor set by the APIs the chart renders (autoscaling/v2, policy/v1) and by the `restricted` Pod
 # Security Standard the pod is built to meet.
