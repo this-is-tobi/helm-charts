@@ -3868,6 +3868,50 @@ entries:
   - annotations:
       artifacthub.io/changes: |
         - kind: changed
+          description: Update searxng docker tag to v2026.12.6-fb4f59582
+          links:
+            - name: Pull Request
+              url: https://github.com/this-is-tobi/helm-charts/pull/173
+      artifacthub.io/images: |
+        - name: searxng
+          image: docker.io/searxng/searxng:2026.12.6-fb4f59582
+        - name: valkey
+          image: docker.io/valkey/valkey:9.1.0-alpine3.23@sha256:c9b77919daeba2c02ad954d0c844cc4e7142069d177b89c5fd771f405daf9e02
+      artifacthub.io/license: MIT
+    apiVersion: v2
+    appVersion: 2026.12.6-fb4f59582
+    created: "2026-12-06T09:12:39.562393688Z"
+    dependencies:
+    - condition: valkey.enabled
+      name: valkey
+      repository: oci://registry-1.docker.io/cloudpirates
+      version: 0.26.2
+    description: Secure, plug-and-play Helm chart for SearXNG, the privacy-respecting
+      metasearch engine, with optional Valkey for its limiter.
+    digest: 33f3c1d2be2e942415287d2cf965de730e05780eda62378bfbf41947e9c0984f
+    home: https://github.com/searxng/searxng
+    keywords:
+    - searxng
+    - search
+    - metasearch
+    - privacy
+    - valkey
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - email: this-is-tobi@proton.me
+      name: this-is-tobi
+      url: https://this-is-tobi.com
+    name: searxng
+    sources:
+    - https://github.com/this-is-tobi/helm-charts
+    - https://github.com/searxng/searxng
+    type: application
+    urls:
+    - https://github.com/this-is-tobi/helm-charts/releases/download/searxng-0.6.1/searxng-0.6.1.tgz
+    version: 0.6.1
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
           description: Update searxng docker tag to v2026.12.4-e734a72f5
           links:
             - name: Pull Request
@@ -5379,4 +5423,4 @@ entries:
     urls:
     - https://github.com/this-is-tobi/helm-charts/releases/download/vso-utils-0.0.1/vso-utils-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-06T09:03:49.879246659Z"
+generated: "2026-12-06T09:12:39.562665186Z"
