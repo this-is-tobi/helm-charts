@@ -24,7 +24,7 @@ permissions: {}
 
 jobs:
   release:
-    uses: this-is-tobi/github-workflows/.github/workflows/release-helm.yml@66c1ae4400b5c41f1cb1684ef508bb14516d98e7 # v0.48.6
+    uses: this-is-tobi/github-workflows/.github/workflows/release-helm.yml@604ddef08348fc274f486e396272fbac2f19de61 # v0.48.7
     permissions:
       contents: write
       packages: write
@@ -51,7 +51,7 @@ jobs:
   attest:
     needs: release
     if: ${{ !cancelled() }}
-    uses: this-is-tobi/github-workflows/.github/workflows/attest-helm.yml@66c1ae4400b5c41f1cb1684ef508bb14516d98e7 # v0.48.6
+    uses: this-is-tobi/github-workflows/.github/workflows/attest-helm.yml@604ddef08348fc274f486e396272fbac2f19de61 # v0.48.7
     permissions:
       packages: write
       id-token: write
