@@ -3868,6 +3868,50 @@ entries:
   - annotations:
       artifacthub.io/changes: |
         - kind: changed
+          description: Update valkey docker tag to v0.26.3
+          links:
+            - name: Pull Request
+              url: https://github.com/this-is-tobi/helm-charts/pull/176
+      artifacthub.io/images: |
+        - name: searxng
+          image: docker.io/searxng/searxng:2026.12.6-fb4f59582
+        - name: valkey
+          image: docker.io/valkey/valkey:9.1.0-alpine3.23@sha256:c9b77919daeba2c02ad954d0c844cc4e7142069d177b89c5fd771f405daf9e02
+      artifacthub.io/license: MIT
+    apiVersion: v2
+    appVersion: 2026.12.6-fb4f59582
+    created: "2026-12-13T17:13:13.749802739Z"
+    dependencies:
+    - condition: valkey.enabled
+      name: valkey
+      repository: oci://registry-1.docker.io/cloudpirates
+      version: 0.26.3
+    description: Secure, plug-and-play Helm chart for SearXNG, the privacy-respecting
+      metasearch engine, with optional Valkey for its limiter.
+    digest: 8bdf9b1bc4c799fa08621134023ee9fdf66c12821f0511e8a2de777a08324324
+    home: https://github.com/searxng/searxng
+    keywords:
+    - searxng
+    - search
+    - metasearch
+    - privacy
+    - valkey
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - email: this-is-tobi@proton.me
+      name: this-is-tobi
+      url: https://this-is-tobi.com
+    name: searxng
+    sources:
+    - https://github.com/this-is-tobi/helm-charts
+    - https://github.com/searxng/searxng
+    type: application
+    urls:
+    - https://github.com/this-is-tobi/helm-charts/releases/download/searxng-0.6.2/searxng-0.6.2.tgz
+    version: 0.6.2
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
           description: Update searxng docker tag to v2026.12.6-fb4f59582
           links:
             - name: Pull Request
@@ -5423,4 +5467,4 @@ entries:
     urls:
     - https://github.com/this-is-tobi/helm-charts/releases/download/vso-utils-0.0.1/vso-utils-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-06T09:12:39.562665186Z"
+generated: "2026-12-13T17:13:13.750053007Z"
