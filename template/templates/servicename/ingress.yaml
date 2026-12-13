@@ -45,7 +45,7 @@ spec:
           {{- else }}
             name: {{ $fullNameApp }}
             port:
-              number: 80
+              number: {{ $svcPortApp }}
           {{- end }}
       {{- end }}
   {{- end }}
