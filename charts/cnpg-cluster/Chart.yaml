@@ -11,10 +11,10 @@ annotations:
   artifacthub.io/license: MIT
   artifacthub.io/changes: |
     - kind: changed
-      description: Update dependency norwoodj/helm-docs to v1.15.1
+      description: Update dependency norwoodj/helm-docs to v1.16.0
       links:
         - name: Pull Request
-          url: https://github.com/this-is-tobi/helm-charts/pull/165
+          url: https://github.com/this-is-tobi/helm-charts/pull/181
 keywords:
 - postgresql
 - postgres

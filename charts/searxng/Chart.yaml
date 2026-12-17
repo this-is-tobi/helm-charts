@@ -13,10 +13,10 @@ annotations:
   artifacthub.io/license: MIT
   artifacthub.io/changes: |
     - kind: changed
-      description: Update valkey docker tag to v0.27.0
+      description: Update dependency norwoodj/helm-docs to v1.16.0
       links:
         - name: Pull Request
-          url: https://github.com/this-is-tobi/helm-charts/pull/180
+          url: https://github.com/this-is-tobi/helm-charts/pull/181
   artifacthub.io/images: |
     - name: searxng
       image: docker.io/searxng/searxng:2026.12.6-fb4f59582
