@@ -1,7 +1,7 @@
 apiVersion: v2
 name: system-upgrade-controller
 type: application
-version: 0.1.3
+version: 0.1.4
 appVersion: "v0.20.2"
 description: Secure, plug-and-play Helm chart for the Rancher system-upgrade-controller, with a one-value k3s upgrade preset and generic upgrade Plans.
 # Floor set by the APIs the chart renders (apiextensions/v1, coordination/v1 leases, batch/v1
@@ -14,10 +14,10 @@ annotations:
   artifacthub.io/license: MIT
   artifacthub.io/changes: |
     - kind: changed
-      description: Update dependency norwoodj/helm-docs to v1.16.0
+      description: Update dependency norwoodj/helm-docs to v1.16.1
       links:
         - name: Pull Request
-          url: https://github.com/this-is-tobi/helm-charts/pull/181
+          url: https://github.com/this-is-tobi/helm-charts/pull/182
   artifacthub.io/images: |
     - name: system-upgrade-controller
       image: docker.io/rancher/system-upgrade-controller:v0.20.2

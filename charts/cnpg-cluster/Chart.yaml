@@ -1,7 +1,7 @@
 apiVersion: v2
 name: cnpg-cluster
 type: application
-version: 2.4.2
+version: 2.4.3
 appVersion: "1.29.0"
 description: "DEPRECATED - use the official CloudNativePG cluster chart. A Helm Chart to deploy easily a CNPG cluster"
 home: https://cloudnative-pg.io
@@ -11,10 +11,10 @@ annotations:
   artifacthub.io/license: MIT
   artifacthub.io/changes: |
     - kind: changed
-      description: Update dependency norwoodj/helm-docs to v1.16.0
+      description: Update dependency norwoodj/helm-docs to v1.16.1
       links:
         - name: Pull Request
-          url: https://github.com/this-is-tobi/helm-charts/pull/181
+          url: https://github.com/this-is-tobi/helm-charts/pull/182
 keywords:
 - postgresql
 - postgres
