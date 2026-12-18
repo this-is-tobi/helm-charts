@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 
-HELM_DOCS_VERSION="1.16.0"
+HELM_DOCS_VERSION="1.16.1"
 
 # Generates the README.md of every chart, for the caller to commit (the check that they are up to date is the shared
 # lint-helm workflow's).
