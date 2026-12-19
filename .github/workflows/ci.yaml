@@ -23,7 +23,7 @@ permissions: {}
 jobs:
   lint-helm-charts:
     if: ${{ !github.event.pull_request.draft }}
-    uses: this-is-tobi/github-workflows/.github/workflows/lint-helm.yml@4c71c4784649ac70fa1fe317a3d10cc2e9233678 # v0.48.8
+    uses: this-is-tobi/github-workflows/.github/workflows/lint-helm.yml@51af252447da2f98d4fa2f15a441a9eacafaf7e0 # v0.48.9
     permissions:
       contents: read
     with:
@@ -34,7 +34,7 @@ jobs:
   # The whole repository, not only charts/: the template chart's README is generated too.
   lint-helm-docs:
     if: ${{ !github.event.pull_request.draft }}
-    uses: this-is-tobi/github-workflows/.github/workflows/lint-helm.yml@4c71c4784649ac70fa1fe317a3d10cc2e9233678 # v0.48.8
+    uses: this-is-tobi/github-workflows/.github/workflows/lint-helm.yml@51af252447da2f98d4fa2f15a441a9eacafaf7e0 # v0.48.9
     permissions:
       contents: read
     with:
@@ -49,7 +49,7 @@ jobs:
     needs:
       - lint-helm-charts
       - lint-helm-docs
-    uses: this-is-tobi/github-workflows/.github/workflows/test-helm.yml@4c71c4784649ac70fa1fe317a3d10cc2e9233678 # v0.48.8
+    uses: this-is-tobi/github-workflows/.github/workflows/test-helm.yml@51af252447da2f98d4fa2f15a441a9eacafaf7e0 # v0.48.9
     permissions:
       contents: read
     with:
@@ -224,6 +224,6 @@ jobs:
       - test-searxng
       - test-homepage
       - test-renovate
-    uses: this-is-tobi/github-workflows/.github/workflows/check-jobs.yml@4c71c4784649ac70fa1fe317a3d10cc2e9233678 # v0.48.8
+    uses: this-is-tobi/github-workflows/.github/workflows/check-jobs.yml@51af252447da2f98d4fa2f15a441a9eacafaf7e0 # v0.48.9
     with:
       NEEDS: ${{ toJson(needs) }}
