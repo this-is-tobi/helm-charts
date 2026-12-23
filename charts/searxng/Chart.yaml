@@ -13,10 +13,10 @@ annotations:
   artifacthub.io/license: MIT
   artifacthub.io/changes: |
     - kind: changed
-      description: Update valkey docker tag to v0.27.1
+      description: Update valkey docker tag to v0.28.1
       links:
         - name: Pull Request
-          url: https://github.com/this-is-tobi/helm-charts/pull/185
+          url: https://github.com/this-is-tobi/helm-charts/pull/187
   artifacthub.io/images: |
     - name: searxng
       image: docker.io/searxng/searxng:2026.12.6-fb4f59582

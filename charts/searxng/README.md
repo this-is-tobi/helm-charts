@@ -1,6 +1,6 @@
 # searxng
 
-![Version: 0.7.2](https://img.shields.io/badge/Version-0.7.2-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2026.12.6-fb4f59582](https://img.shields.io/badge/AppVersion-2026.12.6--fb4f59582-informational?style=flat-square)
+![Version: 0.8.0](https://img.shields.io/badge/Version-0.8.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: 2026.12.6-fb4f59582](https://img.shields.io/badge/AppVersion-2026.12.6--fb4f59582-informational?style=flat-square)
 
 Secure, plug-and-play Helm chart for SearXNG, the privacy-respecting metasearch engine, with optional Valkey for its limiter.
 
@@ -12,7 +12,7 @@ Kubernetes: `>=1.25.0-0`
 
 | Repository | Name | Version |
 |------------|------|---------|
-| oci://registry-1.docker.io/cloudpirates | valkey | 0.27.1 |
+| oci://registry-1.docker.io/cloudpirates | valkey | 0.28.1 |
 
 ## Overview
 
@@ -34,7 +34,7 @@ helm install searxng tobi/searxng --namespace searxng --create-namespace
 
 **Using OCI Registry (Recommended):**
 ```sh
-helm install searxng oci://ghcr.io/this-is-tobi/charts/searxng --version 0.7.2 \
+helm install searxng oci://ghcr.io/this-is-tobi/charts/searxng --version 0.8.0 \
   --namespace searxng --create-namespace
 ```
 
@@ -55,7 +55,7 @@ spec:
   sources:
   - repoURL: ghcr.io/this-is-tobi/charts
     chart: searxng
-    targetRevision: 0.7.2
+    targetRevision: 0.8.0
     helm:
       releaseName: searxng
       values: |
