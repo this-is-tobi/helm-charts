@@ -9,7 +9,7 @@ spec:
   {{- if not .Values.servicename.autoscaling.enabled }}
   replicas: {{ .Values.servicename.replicaCount }}
   {{- end }}
-  revisionHistoryLimit: {{ .Values.servicename.revisionHistoryLimit | default 10 }}
+  revisionHistoryLimit: {{ ternary .Values.servicename.revisionHistoryLimit 10 (include "helper.isSet" .Values.servicename.revisionHistoryLimit | empty | not) }}
   selector:
     matchLabels: {{- include "helper.selectorLabels" (dict "root" . "componentName" "servicename") | nindent 6 }}
   serviceName: {{ include "helper.componentFullname" (dict "root" . "componentName" "servicename") }}
