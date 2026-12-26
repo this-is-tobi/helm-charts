@@ -5,6 +5,48 @@ entries:
       artifacthub.io/category: storage
       artifacthub.io/changes: |
         - kind: changed
+          description: Update dependency norwoodj/helm-docs to v1.16.1
+          links:
+            - name: Pull Request
+              url: https://github.com/this-is-tobi/helm-charts/pull/182
+      artifacthub.io/license: MIT
+    apiVersion: v2
+    appVersion: 1.4.12
+    created: "2026-12-26T23:18:37.737855147Z"
+    description: Production-ready Helm chart for automated backups of PostgreSQL,
+      MariaDB, MongoDB, etcd, Vault, Qdrant, and S3 buckets to S3-compatible storage
+      with configurable schedules and retention policies.
+    digest: efc5270465568a1fd7194c7b1e9c59649550d17ed3175c653418fd3187c58ae2
+    keywords:
+    - backup
+    - postgresql
+    - mariadb
+    - mongodb
+    - etcd
+    - vault
+    - qdrant
+    - s3
+    - rclone
+    - cronjob
+    - kubernetes
+    - database
+    - snapshots
+    maintainers:
+    - email: this-is-tobi@proton.me
+      name: this-is-tobi
+      url: https://this-is-tobi.com
+    name: backup-utils
+    sources:
+    - https://github.com/this-is-tobi/helm-charts
+    - https://github.com/this-is-tobi/tools
+    type: application
+    urls:
+    - https://github.com/this-is-tobi/helm-charts/releases/download/backup-utils-2.6.6/backup-utils-2.6.6.tgz
+    version: 2.6.6
+  - annotations:
+      artifacthub.io/category: storage
+      artifacthub.io/changes: |
+        - kind: changed
           description: Update dependency norwoodj/helm-docs to v1.16.0
           links:
             - name: Pull Request
@@ -1701,6 +1743,46 @@ entries:
     - https://github.com/this-is-tobi/helm-charts/releases/download/backup-utils-0.1.0/backup-utils-0.1.0.tgz
     version: 0.1.0
   cnpg-cluster:
+  - annotations:
+      artifacthub.io/category: database
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Update dependency norwoodj/helm-docs to v1.16.1
+          links:
+            - name: Pull Request
+              url: https://github.com/this-is-tobi/helm-charts/pull/182
+      artifacthub.io/license: MIT
+    apiVersion: v2
+    appVersion: 1.29.0
+    created: "2026-12-26T23:18:37.919611525Z"
+    deprecated: true
+    description: DEPRECATED - use the official CloudNativePG cluster chart. A Helm
+      Chart to deploy easily a CNPG cluster
+    digest: ce94673210a992b9881dd972631557118054247b2ba0f57f0c4926e7de534e02
+    home: https://cloudnative-pg.io
+    keywords:
+    - postgresql
+    - postgres
+    - cnpg
+    - cloudnative-pg
+    - database
+    - operator
+    - high-availability
+    - backup
+    - replication
+    - kubernetes
+    maintainers:
+    - email: this-is-tobi@proton.me
+      name: this-is-tobi
+      url: https://this-is-tobi.com
+    name: cnpg-cluster
+    sources:
+    - https://github.com/this-is-tobi/helm-charts
+    - https://artifacthub.io/packages/helm/cloudnative-pg/cloudnative-pg
+    type: application
+    urls:
+    - https://github.com/this-is-tobi/helm-charts/releases/download/cnpg-cluster-2.4.3/cnpg-cluster-2.4.3.tgz
+    version: 2.4.3
   - annotations:
       artifacthub.io/category: database
       artifacthub.io/changes: |
@@ -3733,6 +3815,43 @@ entries:
   - annotations:
       artifacthub.io/changes: |
         - kind: changed
+          description: Update dependency norwoodj/helm-docs to v1.16.1
+          links:
+            - name: Pull Request
+              url: https://github.com/this-is-tobi/helm-charts/pull/182
+      artifacthub.io/images: |
+        - name: homepage
+          image: ghcr.io/gethomepage/homepage:v2.9.1
+      artifacthub.io/license: Apache-2.0
+    apiVersion: v2
+    appVersion: v2.9.1
+    created: "2026-12-26T23:18:38.114803219Z"
+    description: Secure, plug-and-play Helm chart for Homepage, the customizable application
+      dashboard, with optional Kubernetes service discovery and built-in authentication.
+    digest: 3fa13fe1f6a7c43b35cecc3d993ff65349e3b3f4cd65a360edb8a97de9700531
+    home: https://github.com/gethomepage/homepage
+    keywords:
+    - homepage
+    - dashboard
+    - startpage
+    - services
+    - kubernetes
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - email: this-is-tobi@proton.me
+      name: this-is-tobi
+      url: https://this-is-tobi.com
+    name: homepage
+    sources:
+    - https://github.com/this-is-tobi/helm-charts
+    - https://github.com/gethomepage/homepage
+    type: application
+    urls:
+    - https://github.com/this-is-tobi/helm-charts/releases/download/homepage-0.4.2/homepage-0.4.2.tgz
+    version: 0.4.2
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
           description: Update dependency norwoodj/helm-docs to v1.16.0
           links:
             - name: Pull Request
@@ -3984,6 +4103,50 @@ entries:
     - https://github.com/this-is-tobi/helm-charts/releases/download/homepage-0.1.0/homepage-0.1.0.tgz
     version: 0.1.0
   searxng:
+  - annotations:
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Update dependency norwoodj/helm-docs to v1.16.1
+          links:
+            - name: Pull Request
+              url: https://github.com/this-is-tobi/helm-charts/pull/182
+      artifacthub.io/images: |
+        - name: searxng
+          image: docker.io/searxng/searxng:2026.12.6-fb4f59582
+        - name: valkey
+          image: docker.io/valkey/valkey:9.1.0-alpine3.23@sha256:c9b77919daeba2c02ad954d0c844cc4e7142069d177b89c5fd771f405daf9e02
+      artifacthub.io/license: MIT
+    apiVersion: v2
+    appVersion: 2026.12.6-fb4f59582
+    created: "2026-12-26T23:18:38.350442024Z"
+    dependencies:
+    - condition: valkey.enabled
+      name: valkey
+      repository: oci://registry-1.docker.io/cloudpirates
+      version: 0.28.2
+    description: Secure, plug-and-play Helm chart for SearXNG, the privacy-respecting
+      metasearch engine, with optional Valkey for its limiter.
+    digest: d31789b7030681e3af0b4e63a53e8706041dce1bad2858eae9d606173fede185
+    home: https://github.com/searxng/searxng
+    keywords:
+    - searxng
+    - search
+    - metasearch
+    - privacy
+    - valkey
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - email: this-is-tobi@proton.me
+      name: this-is-tobi
+      url: https://this-is-tobi.com
+    name: searxng
+    sources:
+    - https://github.com/this-is-tobi/helm-charts
+    - https://github.com/searxng/searxng
+    type: application
+    urls:
+    - https://github.com/this-is-tobi/helm-charts/releases/download/searxng-0.8.2/searxng-0.8.2.tgz
+    version: 0.8.2
   - annotations:
       artifacthub.io/changes: |
         - kind: changed
@@ -4860,6 +5023,71 @@ entries:
       artifacthub.io/category: integration-delivery
       artifacthub.io/changes: |
         - kind: changed
+          description: Update dependency norwoodj/helm-docs to v1.16.1
+          links:
+            - name: Pull Request
+              url: https://github.com/this-is-tobi/helm-charts/pull/182
+      artifacthub.io/crds: |
+        - kind: Plan
+          version: v1
+          name: plans.upgrade.cattle.io
+          displayName: Plan
+          description: A set of nodes to upgrade and how to upgrade them.
+      artifacthub.io/crdsExamples: |
+        - apiVersion: upgrade.cattle.io/v1
+          kind: Plan
+          metadata:
+            name: server-plan
+          spec:
+            concurrency: 1
+            cordon: true
+            nodeSelector:
+              matchExpressions:
+              - key: node-role.kubernetes.io/control-plane
+                operator: In
+                values: ["true"]
+            serviceAccountName: system-upgrade-controller
+            upgrade:
+              image: docker.io/rancher/k3s-upgrade
+            version: v1.36.4+k3s1
+      artifacthub.io/images: |
+        - name: system-upgrade-controller
+          image: docker.io/rancher/system-upgrade-controller:v0.20.2
+        - name: kubectl
+          image: docker.io/rancher/kubectl:v1.30.3
+      artifacthub.io/license: MIT
+    apiVersion: v2
+    appVersion: v0.20.2
+    created: "2026-12-26T23:18:38.558046897Z"
+    description: Secure, plug-and-play Helm chart for the Rancher system-upgrade-controller,
+      with a one-value k3s upgrade preset and generic upgrade Plans.
+    digest: 9f94de84c398cafd2aa3b270937f7b975d3e1efc11b994eeaa7b8ca2742ac66f
+    home: https://github.com/rancher/system-upgrade-controller
+    keywords:
+    - system-upgrade-controller
+    - k3s
+    - rke2
+    - upgrade
+    - kubernetes
+    - nodes
+    - plan
+    kubeVersion: '>=1.25.0-0'
+    maintainers:
+    - email: this-is-tobi@proton.me
+      name: this-is-tobi
+      url: https://this-is-tobi.com
+    name: system-upgrade-controller
+    sources:
+    - https://github.com/this-is-tobi/helm-charts
+    - https://github.com/rancher/system-upgrade-controller
+    type: application
+    urls:
+    - https://github.com/this-is-tobi/helm-charts/releases/download/system-upgrade-controller-0.1.4/system-upgrade-controller-0.1.4.tgz
+    version: 0.1.4
+  - annotations:
+      artifacthub.io/category: integration-delivery
+      artifacthub.io/changes: |
+        - kind: changed
           description: Update dependency norwoodj/helm-docs to v1.16.0
           links:
             - name: Pull Request
@@ -5111,6 +5339,52 @@ entries:
     - https://github.com/this-is-tobi/helm-charts/releases/download/system-upgrade-controller-0.1.0/system-upgrade-controller-0.1.0.tgz
     version: 0.1.0
   vso-utils:
+  - annotations:
+      artifacthub.io/category: security
+      artifacthub.io/changes: |
+        - kind: changed
+          description: Update dependency norwoodj/helm-docs to v1.16.1
+          links:
+            - name: Pull Request
+              url: https://github.com/this-is-tobi/helm-charts/pull/182
+      artifacthub.io/license: MIT
+    apiVersion: v2
+    appVersion: 1.6.0
+    created: "2026-12-26T23:18:38.748573474Z"
+    dependencies:
+    - alias: vso
+      condition: vso.enabled
+      name: vault-secrets-operator
+      repository: https://helm.releases.hashicorp.com
+      version: '>=1.0.0'
+    description: Production-ready Helm chart for managing HashiCorp Vault Secret Operator
+      resources - sync static secrets, generate dynamic credentials, issue PKI certificates,
+      and configure Vault authentication.
+    digest: 6d7154d6561bf1326f9592f3917ad9f4ea89307082b362860659327bc43cb194
+    keywords:
+    - vault
+    - secrets
+    - hashicorp
+    - vso
+    - vault-secrets-operator
+    - kubernetes
+    - security
+    - pki
+    - dynamic-secrets
+    maintainers:
+    - email: this-is-tobi@proton.me
+      name: this-is-tobi
+      url: https://this-is-tobi.com
+    name: vso-utils
+    sources:
+    - https://github.com/this-is-tobi/helm-charts
+    - https://artifacthub.io/packages/helm/hashicorp/vault-secrets-operator
+    - https://developer.hashicorp.com/vault/docs/platform/k8s/vso
+    - https://github.com/hashicorp/vault-secrets-operator
+    type: application
+    urls:
+    - https://github.com/this-is-tobi/helm-charts/releases/download/vso-utils-2.4.3/vso-utils-2.4.3.tgz
+    version: 2.4.3
   - annotations:
       artifacthub.io/category: security
       artifacthub.io/changes: |
@@ -5961,4 +6235,4 @@ entries:
     urls:
     - https://github.com/this-is-tobi/helm-charts/releases/download/vso-utils-0.0.1/vso-utils-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-26T23:12:30.978913587Z"
+generated: "2026-12-26T23:18:38.748903393Z"
