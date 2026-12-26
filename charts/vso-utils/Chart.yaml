@@ -10,10 +10,10 @@ annotations:
   artifacthub.io/license: MIT
   artifacthub.io/changes: |
     - kind: changed
-      description: Update dependency norwoodj/helm-docs to v1.16.0
+      description: Update dependency norwoodj/helm-docs to v1.16.1
       links:
         - name: Pull Request
-          url: https://github.com/this-is-tobi/helm-charts/pull/181
+          url: https://github.com/this-is-tobi/helm-charts/pull/182
 keywords:
 - vault
 - secrets
