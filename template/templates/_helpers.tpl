@@ -7,6 +7,18 @@ Expand the name of the chart.
 
 
 {{/*
+Whether a value is set. True for any value, including a falsy one such as `0` or `false`; false only
+when it is absent or null (`toString` renders those as "<nil>", not as "") or the empty string. Use it
+for numeric fields where 0 is meaningful (`backoffLimit: 0` = never retry, `maxUnavailable: 0` = block
+every voluntary eviction...), which `if`/`with`/`default` would silently drop or replace.
+Usage: {{ if include "helper.isSet" .Values.x }}
+*/}}
+{{- define "helper.isSet" -}}
+{{- if not (or (kindIs "invalid" .) (eq (toString .) "")) }}true{{ end -}}
+{{- end -}}
+
+
+{{/*
 Create a default fully qualified app name.
 We truncate at 63 chars because some Kubernetes name fields are limited to this (by the DNS naming spec).
 If release name contains chart name it will be used as a full name.
@@ -341,9 +353,9 @@ Parameters:
 {{- if and $component.image.digest (not (regexMatch "^[a-z0-9]+:[a-fA-F0-9]{32,}$" $component.image.digest)) -}}
 {{- fail (printf "%s.image.digest must be a full digest such as \"sha256:<hex>\", got %q" $name (toString $component.image.digest)) -}}
 {{- end -}}
-{{- /* Compared as strings so a deliberate `0` counts as set: `maxUnavailable: 0` blocks every
-voluntary eviction, and `toString` maps only the two unset forms (nil and "") to "". */ -}}
-{{- if and $component.pdb.enabled (eq (toString $component.pdb.minAvailable) "") (eq (toString $component.pdb.maxUnavailable) "") -}}
+{{- /* `helper.isSet` so a deliberate `0` counts as set (`maxUnavailable: 0` blocks every voluntary
+eviction) while an absent or null value does not. */ -}}
+{{- if and $component.pdb.enabled (not (include "helper.isSet" $component.pdb.minAvailable)) (not (include "helper.isSet" $component.pdb.maxUnavailable)) -}}
 {{- fail (printf "%s.pdb needs minAvailable or maxUnavailable when enabled - a budget with neither set does not restrict evictions at all" $name) -}}
 {{- end -}}
 {{- end -}}
@@ -506,7 +518,7 @@ spec:
   {{- if $component.dnsConfig }}
   dnsConfig: {{- toYaml $component.dnsConfig | nindent 4 }}
   {{- end }}
-  {{- if $component.terminationGracePeriodSeconds }}
+  {{- if include "helper.isSet" $component.terminationGracePeriodSeconds }}
   terminationGracePeriodSeconds: {{ $component.terminationGracePeriodSeconds }}
   {{- end }}
   {{- if $component.podSecurityContext }}
@@ -612,7 +624,7 @@ Parameters:
 {{- $root := .root -}}
 {{- $name := .name -}}
 {{- $job := .job -}}
-{{- if $job.backoffLimit }}
+{{- if include "helper.isSet" $job.backoffLimit }}
 backoffLimit: {{ $job.backoffLimit }}
 {{- end }}
 {{- if $job.completions }}
@@ -622,7 +634,7 @@ parallelism: {{ $job.parallelism | default 1 }}
 {{- if $job.activeDeadlineSeconds }}
 activeDeadlineSeconds: {{ $job.activeDeadlineSeconds }}
 {{- end }}
-{{- if $job.ttlSecondsAfterFinished }}
+{{- if include "helper.isSet" $job.ttlSecondsAfterFinished }}
 ttlSecondsAfterFinished: {{ $job.ttlSecondsAfterFinished }}
 {{- end }}
 template:

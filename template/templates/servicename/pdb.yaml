@@ -12,11 +12,11 @@ metadata:
   annotations: {{- toYaml .Values.servicename.pdb.annotations | nindent 4 }}
   {{- end }}
 spec:
-  {{- /* Tested against the empty string rather than for truthiness: `maxUnavailable: 0` is a valid
-  setting (it blocks every voluntary eviction) but is falsy, so `with`/`if` would silently fall
-  through to minAvailable. `toString` maps both nil and "" to "", which are the two unset forms.
-  `helper.component.validate` guarantees at least one of the two is set. */ -}}
-  {{- if ne (toString .Values.servicename.pdb.maxUnavailable) "" }}
+  {{- /* Not tested for truthiness: `maxUnavailable: 0` is a valid setting (it blocks every voluntary
+  eviction) but is falsy, so `with`/`if` would silently fall through to minAvailable. `helper.isSet`
+  counts 0 as set and an absent or null value as unset. `helper.component.validate` guarantees at
+  least one of the two is set. */ -}}
+  {{- if include "helper.isSet" .Values.servicename.pdb.maxUnavailable }}
   maxUnavailable: {{ .Values.servicename.pdb.maxUnavailable }}
   {{- else }}
   minAvailable: {{ .Values.servicename.pdb.minAvailable }}

@@ -6,7 +6,7 @@ metadata:
   name: {{ include "helper.componentFullname" (dict "root" . "componentName" "servicename") }}
   labels: {{- (include "helper.labels" (dict "root" . "componentName" "servicename")) | nindent 4 }}
 spec:
-  revisionHistoryLimit: {{ .Values.servicename.revisionHistoryLimit | default 10 }}
+  revisionHistoryLimit: {{ ternary .Values.servicename.revisionHistoryLimit 10 (include "helper.isSet" .Values.servicename.revisionHistoryLimit | empty | not) }}
   selector:
     matchLabels: {{- include "helper.selectorLabels" (dict "root" . "componentName" "servicename") | nindent 6 }}
   {{- with .Values.servicename.updateStrategy }}
