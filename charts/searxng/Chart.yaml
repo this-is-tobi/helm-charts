@@ -13,7 +13,7 @@ annotations:
   artifacthub.io/license: MIT
   artifacthub.io/changes: |
     - kind: changed
-      description: Update valkey docker tag to v0.28.3
+      description: Update valkey docker tag to v0.28.4
       links:
         - name: Pull Request
           url: https://github.com/this-is-tobi/helm-charts/pull/192
